@@ -38,7 +38,7 @@
         gallium_colstag {
             display-name = "GalliumColstag";
             bindings = <
-&kp LSHFT  &kp B  &kp L  &kp D  &kp C  &kp V  &kp J  &kp Y  &kp O  &kp U  &trans  &kp MINUS  &kp TAB  &mt LGUI N  &mt LEFT_ALT R  &mt LEFT_CONTROL T  &mt LEFT_SHIFT S  &kp G  &kp P  &mt RIGHT_SHIFT H  &mt RIGHT_CONTROL A  &mt RIGHT_ALT E  &mt RIGHT_GUI I  &kp APOS  &mo 5  &kp X  &kp Q  &kp M  &kp W  &kp Z  &kp K  &kp T  &kp COMMA  &kp PERIOD  &kp SLASH  &kp RIGHT_CONTROL  &kp BACKSPACE  &lt 2 ESCAPE  &kp SPACE  &kp SPACE  &lt 3 RET  &kp DELETE
+&kp LSHFT  &kp B  &kp L  &kp D  &kp C  &kp V  &kp J  &kp Y  &kp O  &kp U  &kp QUESTION  &kp MINUS  &kp TAB  &mt LGUI N  &mt LEFT_ALT R  &mt LEFT_CONTROL T  &mt LEFT_SHIFT S  &kp G  &kp P  &mt RIGHT_SHIFT H  &mt RIGHT_CONTROL A  &mt RIGHT_ALT E  &mt RIGHT_GUI I  &kp APOS  &mo 5  &kp X  &kp Q  &kp M  &kp W  &kp Z  &kp K  &kp M  &kp COMMA  &kp PERIOD  &kp SEMI  &kp SLASH  &mo 2  &kp BACKSPACE  &mt LEFT_ALT ESCAPE  &kp RET  &kp SPACE  &lt 3 DEL
             >;
         };
 
@@ -52,14 +52,14 @@
             //                    | GUI | LWR | SPC | ENT | RSE  | ALT |
 
             bindings = <
-&kp LEFT_SHIFT  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp MINUS  &kp TAB  &mt LEFT_GUI A  &mt LEFT_ALT S  &mt LEFT_CONTROL D  &mt LEFT_SHIFT F  &kp G  &kp H  &mt RIGHT_SHIFT J  &mt RIGHT_CONTROL K  &mt RIGHT_ALT L  &mt RIGHT_GUI SEMI  &kp SQT  &mo 5  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp RIGHT_CONTROL  &kp BACKSPACE  &lt 2 ESCAPE  &kp SPACE  &kp SPACE  &lt 3 RET  &kp DELETE
+&kp LEFT_SHIFT  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp MINUS  &kp TAB  &mt LEFT_GUI A  &mt LEFT_ALT S  &mt LEFT_CONTROL D  &mt LEFT_SHIFT F  &kp G  &kp H  &mt RIGHT_SHIFT J  &mt RIGHT_CONTROL K  &mt RIGHT_ALT L  &mt RIGHT_GUI SEMI  &kp SQT  &mo 5  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp QUESTION  &kp SLASH  &mo 2  &kp BACKSPACE  &mt LEFT_ALT ESCAPE  &kp RET  &kp SPACE  &lt 3 DELETE
             >;
         };
 
         num_nav {
             display-name = "NUMNAV";
             bindings = <
-&kp LEFT_SHIFT  &trans  &trans  &kp UP_ARROW  &trans  &trans  &kp ASTRK  &kp N7  &kp N8  &kp N9  &trans  &trans  &kp TAB  &trans  &kp LEFT_ARROW  &kp DOWN  &kp RIGHT  &trans  &kp PLUS  &kp N4  &kp N5  &kp N6  &trans  &kp BSPC  &mo 5  &trans  &trans  &trans  &trans  &studio_unlock  &kp MINUS  &kp N1  &kp N2  &kp N3  &trans  &trans  &kp BSPC  &trans  &trans  &kp DOT  &kp FSLH  &kp N0
+&kp LEFT_SHIFT  &trans  &trans  &kp UP_ARROW  &trans  &trans  &none  &kp N7  &kp N8  &kp N9  &none  &none  &kp TAB  &trans  &kp LEFT_ARROW  &kp DOWN  &kp RIGHT  &trans  &kp PLUS  &kp N4  &kp N5  &kp N6  &kp ASTERISK  &kp SLASH  &mo 5  &trans  &trans  &trans  &trans  &studio_unlock  &kp MINUS  &kp N1  &kp N2  &kp N3  &none  &none  &kp BSPC  &trans  &trans  &none  &kp NUMBER_0  &none
             >;
         };
 
@@ -73,7 +73,7 @@
             //                    | GUI |     | SPC | ENT |     | ALT |
 
             bindings = <
-&kp CAPS  &kp GRAVE  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp SEMI  &kp APOSTROPHE  &trans  &trans  &trans  &trans  &trans  &kp BSPC  &kp RS(NUMBER_3)  &kp RS(LEFT_BRACE)  &kp LS(N9)  &kp RS(NUMBER_0)  &kp RS(LEFT_BRACE)  &kp RS(NUMBER_1)  &trans  &trans  &trans  &trans  &trans  &trans  &mo 5  &kp SLASH  &kp PERIOD  &kp EQUAL  &kp RS(NUMBER_4)  &kp SLASH  &kp BACKSLASH  &trans  &trans  &kp PERIOD  &kp LS(SLASH)  &trans  &kp RS(N5)  &kp LS(SEMI)  &kp RS(NUMBER_2)  &trans  &trans  &trans
+&kp CAPS  &kp GRAVE  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp SEMI  &kp APOSTROPHE  &trans  &trans  &trans  &trans  &trans  &kp BSPC  &kp RS(NUMBER_3)  &kp LEFT_BRACKET  &kp LS(N9)  &kp RS(NUMBER_0)  &kp RIGHT_BRACKET  &kp RS(NUMBER_1)  &trans  &trans  &trans  &trans  &trans  &trans  &mo 5  &kp BACKSLASH  &kp PERIOD  &kp EQUAL  &kp RS(NUMBER_4)  &kp SLASH  &trans  &trans  &trans  &kp PERIOD  &kp LS(SLASH)  &trans  &kp RS(N5)  &kp LS(SEMI)  &kp RS(NUMBER_2)  &trans  &trans  &trans
             >;
         };
 
@@ -87,7 +87,7 @@
             //                    | GUI |     | SPC   | ENT |     | ALT |
 
             bindings = <
-&kp LEFT_SHIFT  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp BSPC  &kp LCTRL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans  &mo 5  &bt BT_CLR  &rgb_ug RGB_TOG  &sys_reset  &bootloader  &studio_unlock  &trans  &trans  &trans  &trans  &trans  &trans  &kp LGUI  &trans  &kp SPACE  &kp LGUI  &trans  &kp SPACE
+&kp LEFT_SHIFT  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp BSPC  &kp LCTRL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans  &mo 5  &bt BT_CLR  &rgb_ug RGB_TOG  &sys_reset  &bootloader  &studio_unlock  &trans  &trans  &trans  &trans  &trans  &trans  &kp LGUI  &trans  &trans  &kp LGUI  &kp SPACE  &trans
             >;
         };
 
