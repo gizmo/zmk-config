@@ -1,4 +1,4 @@
-/*
+l   /*
  * Copyright (c) 2020 The ZMK Contributors
  *
  * SPDX-License-Identifier: MIT
@@ -59,7 +59,7 @@
         num_nav {
             display-name = "NUMNAV";
             bindings = <
-&kp LEFT_SHIFT  &trans  &trans  &kp UP_ARROW  &trans  &kp LC(X)  &none  &kp N7  &kp N8  &kp N9  &none  &none  &kp TAB  &trans  &kp LEFT_ARROW  &kp DOWN  &kp RIGHT  &kp LC(C)  &kp PLUS  &kp N4  &kp N5  &kp N6  &kp ASTERISK  &kp SLASH  &mo 5  &kp HOME  &kp PAGE_UP  &kp PAGE_DOWN  &kp END  &kp LC(V)  &kp MINUS  &kp N1  &kp N2  &kp N3  &kp PERIOD  &none  &kp BSPC  &trans  &trans  &none  &kp NUMBER_0  &none
+&kp LEFT_SHIFT  &none  &none  &kp UP_ARROW  &none  &kp LC(X)  &none  &kp N7  &kp N8  &kp N9  &none  &kp INS  &kp TAB  &none  &kp LEFT_ARROW  &kp DOWN  &kp RIGHT  &kp LC(C)  &kp PLUS  &kp N4  &kp N5  &kp N6  &kp ASTERISK  &kp SLASH  &mo 5  &kp HOME  &kp PAGE_UP  &kp PAGE_DOWN  &kp END  &kp LC(V)  &kp MINUS  &kp N1  &kp N2  &kp N3  &kp PERIOD  &none  &none  &kp BACKSPACE  &none  &none  &kp NUMBER_0  &none
             >;
         };
 
@@ -87,7 +87,7 @@
             //                    | GUI |     | SPC   | ENT |     | ALT |
 
             bindings = <
-&kp LEFT_SHIFT  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp BSPC  &kp LCTRL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans  &mo 5  &bt BT_CLR  &rgb_ug RGB_TOG  &sys_reset  &bootloader  &studio_unlock  &trans  &trans  &trans  &trans  &trans  &trans  &kp LGUI  &trans  &trans  &kp LGUI  &kp SPACE  &trans
+&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &sk F9  &kp F10  &kp F11  &kp F12  &none  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &kp RIGHT_SHIFT  &mo 5  &none  &rgb_ug RGB_TOG  &sys_reset  &bootloader  &studio_unlock  &kp C_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &bt BT_CLR  &kp RIGHT_CONTROL  &kp LGUI  &trans  &trans  &kp LGUI  &kp SPACE  &trans
             >;
         };
 
